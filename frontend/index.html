@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShareFund - Tabungan Kolaboratif</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h2>ShareFund.</h2>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#fitur">Fitur</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+    <button class="btn-login" onclick="showLogin()">Masuk</button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+      <div class="hero-content">
+        <p class="tagline">COLLABORATIVE SAVINGS MANAGEMENT</p>
+
+        <h1>
+          Kelola Tabungan Bersama,
+          <span>Lebih Terarah.</span>
+        </h1>
+
+        <p>
+          ShareFund membantu kelompok mengelola tabungan bersama,
+          mencatat pemasukan dan pengeluaran, serta memantau
+          perkembangan saldo secara praktis dan transparan.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="showRegister()">
+            Mulai Sekarang →
+          </button>
+          <a href="#fitur" class="hero-link">Pelajari Fitur</a>
+        </div>
+
+        <div class="hero-note">
+          <span class="status-dot"></span>
+          Satu tempat untuk mengelola keuangan bersama.
+        </div>
+      </div>
+
+      <!-- VISUAL RINGKASAN -->
+      <div class="hero-visual">
+        <div class="visual-top">
+          <span class="visual-label">SHAREFUND OVERVIEW</span>
+          <span class="visual-status">● ACTIVE</span>
+        </div>
+
+        <div class="visual-main">
+          <div class="visual-icon">SF</div>
+          <p>Collaborative Savings</p>
+          <h2>Manage Together.</h2>
+          <span>Plan · Record · Monitor</span>
+        </div>
+
+        <div class="visual-stats">
+          <div>
+            <span class="visual-symbol income-symbol">↗</span>
+            <p>Pemasukan</p>
+            <strong>Terorganisir</strong>
+          </div>
+          <div>
+            <span class="visual-symbol expense-symbol">↘</span>
+            <p>Pengeluaran</p>
+            <strong>Tercatat</strong>
+          </div>
+        </div>
+
+        <div class="visual-footer">
+          <span>Keuangan lebih terpantau</span>
+          <span>SHAREFUND © 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFORMASI SINGKAT -->
+    <section class="intro-strip">
+      <div>
+        <strong>01</strong>
+        <span>Pencatatan Terstruktur</span>
+      </div>
+      <div>
+        <strong>02</strong>
+        <span>Informasi Transparan</span>
+      </div>
+      <div>
+        <strong>03</strong>
+        <span>Pengelolaan Praktis</span>
+      </div>
+    </section>
+
+    <!-- FITUR -->
+    <section class="features" id="fitur">
+      <div class="section-intro">
+        <p class="section-label">FITUR UTAMA</p>
+        <h2>Semua Kebutuhan Tabungan dalam Satu Platform</h2>
+        <p>
+          Fitur yang membantu kelompok mengatur dan memantau
+          keuangan bersama dengan lebih mudah.
+        </p>
+      </div>
+
+      <div class="feature-list">
+
+        <div class="feature-card">
+          <span class="feature-number">01</span>
+          <div class="feature-icon">↗</div>
+          <h3>Pencatatan Pemasukan</h3>
+          <p>
+            Catat setiap setoran atau kontribusi anggota
+            agar pemasukan kelompok terdokumentasi.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-number">02</span>
+          <div class="feature-icon">↘</div>
+          <h3>Pencatatan Pengeluaran</h3>
+          <p>
+            Simpan informasi penggunaan dana beserta
+            nominal dan keterangan transaksi.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-number">03</span>
+          <div class="feature-icon">◎</div>
+          <h3>Pemantauan Saldo</h3>
+          <p>
+            Pantau saldo terkini dan perkembangan
+            tabungan berdasarkan target kelompok.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-number">04</span>
+          <div class="feature-icon">▤</div>
+          <h3>Riwayat Transaksi</h3>
+          <p>
+            Lihat kembali daftar pemasukan dan
+            pengeluaran yang telah dicatat.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-number">05</span>
+          <div class="feature-icon">＋</div>
+          <h3>Pengelolaan Grup</h3>
+          <p>
+            Buat dan kelola grup tabungan sesuai
+            kebutuhan dan tujuan bersama.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-number">06</span>
+          <div class="feature-icon">✓</div>
+          <h3>Akses Akun</h3>
+          <p>
+            Gunakan akun pribadi untuk masuk dan
+            mengakses informasi grup tabungan.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CARA KERJA -->
+    <section class="how-it-works" id="cara-kerja">
+      <div class="section-intro">
+        <p class="section-label">CARA KERJA</p>
+        <h2>Mulai Mengelola Tabungan dalam 3 Langkah</h2>
+        <p>
+          Proses pengelolaan tabungan dirancang sederhana
+          agar mudah digunakan.
+        </p>
+      </div>
+
+      <div class="steps-list">
+        <div class="step-item">
+          <span>01</span>
+          <h3>Buat Akun</h3>
+          <p>
+            Daftarkan akun menggunakan nama lengkap,
+            email, dan password.
+          </p>
+        </div>
+
+        <div class="step-item">
+          <span>02</span>
+          <h3>Buat Grup Tabungan</h3>
+          <p>
+            Tentukan nama grup, tujuan, dan target
+            tabungan yang ingin dicapai.
+          </p>
+        </div>
+
+        <div class="step-item">
+          <span>03</span>
+          <h3>Catat Transaksi</h3>
+          <p>
+            Masukkan pemasukan atau pengeluaran
+            untuk memantau saldo grup.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATATAN PENGELOLAAN -->
+    <section class="management-note">
+      <div class="note-content">
+        <p class="section-label">PENGELOLAAN KEUANGAN</p>
+        <h2>Catatan yang Rapi Membantu Keuangan Lebih Terarah.</h2>
+        <p>
+          Setiap transaksi memiliki peran penting dalam
+          pengelolaan tabungan kelompok. Dengan pencatatan
+          yang konsisten, anggota dapat mengetahui
+          penggunaan dana dan perkembangan saldo.
+        </p>
+      </div>
+
+      <div class="note-points">
+        <div>
+          <span>✓</span>
+          <p>Catat transaksi sesuai nominal sebenarnya.</p>
+        </div>
+        <div>
+          <span>✓</span>
+          <p>Tambahkan keterangan pada setiap transaksi.</p>
+        </div>
+        <div>
+          <span>✓</span>
+          <p>Periksa riwayat pemasukan dan pengeluaran.</p>
+        </div>
+        <div>
+          <span>✓</span>
+          <p>Pantau saldo dan target tabungan secara berkala.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+      <p class="section-label">TENTANG KAMI</p>
+      <h2>Mengenal ShareFund</h2>
+      <p>
+        ShareFund merupakan aplikasi manajemen tabungan
+        kolaboratif berbasis web yang dirancang untuk
+        membantu kelompok mengelola dana bersama.
+        Aplikasi ini menyediakan pencatatan transaksi,
+        pemantauan saldo, pengaturan target, dan riwayat
+        keuangan dalam satu platform.
+      </p>
+      <div class="about-bottom">
+        <span>Simple Management</span>
+        <span>Financial Transparency</span>
+        <span>Collaborative Savings</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- DASHBOARD -->
+  <section class="dashboard" id="dashboard" style="display: none;">
+    <div class="dashboard-container">
+
+      <!-- HEADER DASHBOARD -->
+      <div class="dashboard-header">
+        <div>
+          <p class="tagline">SHAREFUND / DASHBOARD</p>
+          <h1>Halo, <span id="userName">Pengguna</span>!</h1>
+          <p>Atur tabungan bersama dan pantau perkembangan keuangan grupmu.</p>
+        </div>
+        <button class="btn-login" onclick="logout()">Keluar</button>
+      </div>
+
+      <!-- DAFTAR DAN PEMBUATAN GRUP -->
+      <div class="dashboard-main-grid">
+
+        <div class="dashboard-card group-list-card">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">TABUNGAN BERSAMA</p>
+              <h2>Grup Tabungan Saya</h2>
+              <p class="section-description">
+                Lihat dan kelola grup tabunganmu.
+              </p>
+            </div>
+            <span class="section-icon">▤</span>
+          </div>
+
+          <div id="groupList">
+            <p>Belum ada grup tabungan.</p>
+          </div>
+        </div>
+
+        <!-- BUAT GRUP -->
+        <div class="dashboard-card create-group-card">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">MULAI MENABUNG</p>
+              <h2>Buat Grup Baru</h2>
+              <p class="section-description">
+                Buat ruang tabungan untuk tujuan bersama.
+              </p>
+            </div>
+            <span class="section-icon">＋</span>
+          </div>
+
+          <form id="groupForm">
+            <div class="form-group">
+              <label>Nama Grup</label>
+              <input type="text" id="groupName"
+                placeholder="Contoh: Tabungan Liburan" required>
+            </div>
+
+            <div class="form-group">
+              <label>Tujuan Tabungan</label>
+              <input type="text" id="groupPurpose"
+                placeholder="Contoh: Liburan bersama teman">
+            </div>
+
+            <div class="form-group">
+              <label>Target Tabungan (Rp)</label>
+              <input type="number" id="targetAmount"
+                min="0" placeholder="5000000" required>
+            </div>
+
+            <button type="submit" class="btn-primary">
+              + Buat Grup Tabungan
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- DETAIL GRUP -->
+      <div class="dashboard-card group-detail-card"
+        id="groupDetail" style="display: none;">
+
+        <div class="section-heading">
+          <div>
+            <p class="section-label">RINGKASAN TABUNGAN</p>
+            <h2 id="selectedGroupName">Detail Grup</h2>
+            <p class="section-description">
+              Pantau saldo dan perkembangan target tabungan grup.
+            </p>
+          </div>
+          <span class="section-icon">◎</span>
+        </div>
+
+        <!-- SALDO -->
+        <div class="balance-panel">
+          <p>Saldo Tabungan Saat Ini</p>
+          <h1 id="groupBalance">Rp0</h1>
+
+          <div class="target-info">
+            <span>Target Tabungan</span>
+            <strong id="groupTarget">Rp0</strong>
+          </div>
+        </div>
+
+        <!-- PROGRES -->
+        <div class="progress-section">
+          <div class="progress-heading">
+            <strong>Progres Tabungan</strong>
+            <span id="progressText">0% dari target</span>
+          </div>
+
+          <div class="progress">
+            <div id="groupProgress" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <!-- CATATAN -->
+        <div class="dashboard-note">
+          <div class="note-mark">i</div>
+          <div>
+            <strong>Catatan Pengelolaan</strong>
+            <p>
+              Pastikan setiap pemasukan dan pengeluaran
+              dicatat sesuai transaksi sebenarnya agar
+              saldo grup tetap akurat.
+            </p>
+          </div>
+        </div>
+
+        <div class="dashboard-detail-grid">
+
+          <!-- TAMBAH TRANSAKSI -->
+          <div class="detail-panel">
+            <p class="section-label">CATAT KEUANGAN</p>
+            <h3>Tambah Transaksi</h3>
+            <p class="section-description">
+              Catat pemasukan atau pengeluaran grup.
+            </p>
+
+            <form id="transactionForm">
+              <div class="form-group">
+                <label>Jenis Transaksi</label>
+                <select id="transactionType" required>
+                  <option value="income">Pemasukan</option>
+                  <option value="expense">Pengeluaran</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Nominal (Rp)</label>
+                <input type="number" id="transactionAmount"
+                  min="1" placeholder="100000" required>
+              </div>
+
+              <div class="form-group">
+                <label>Keterangan</label>
+                <input type="text" id="transactionDescription"
+                  placeholder="Contoh: Setoran anggota">
+              </div>
+
+              <button type="submit" class="btn-primary">
+                Simpan Transaksi
+              </button>
+            </form>
+          </div>
+
+          <!-- RIWAYAT TRANSAKSI -->
+          <div class="detail-panel history-panel">
+            <p class="section-label">AKTIVITAS KEUANGAN</p>
+            <h3>Riwayat Transaksi</h3>
+            <p class="section-description">
+              Daftar pemasukan dan pengeluaran grup.
+            </p>
+
+            <div id="transactionList">
+              <p>Belum ada transaksi.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <h3>ShareFund.</h3>
+      <p>Aplikasi Manajemen Tabungan Kolaboratif.</p>
+    </div>
+    <p>© 2026 ShareFund. All rights reserved.</p>
+  </footer>
+
+  <!-- MODAL LOGIN DAN REGISTER -->
+  <div class="modal" id="authModal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal()">×</button>
+
+      <h2 id="modalTitle">Masuk ke ShareFund</h2>
+      <p id="modalDescription">Silakan masuk ke akun kamu.</p>
+
+      <form id="authForm">
+        <div class="form-group" id="nameGroup" style="display:none;">
+          <label>Nama Lengkap</label>
+          <input type="text" id="name"
+            placeholder="Masukkan nama lengkap">
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email"
+            placeholder="Masukkan email" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="password"
+            placeholder="Masukkan password" required>
+        </div>
+
+        <button type="submit" class="btn-primary" id="submitBtn">
+          Masuk
+        </button>
+      </form>
+
+      <p class="switch-auth" id="switchText">
+        Belum punya akun?
+        <a href="#" onclick="showRegister(); return false;">
+          Daftar sekarang
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
